@@ -6,4 +6,4 @@ To install add this
 
 Or use QR code
 
-![QR Code](qrcode.png)
+![QR Code](qr-code.png)
