@@ -1,0 +1,42 @@
+{
+  "name": "Chaturbate",
+  "description": "Browse, search and watch live Chaturbate rooms in Grayjay. Adults only (18+).",
+  "author": "you",
+  "authorUrl": "",
+  "platformUrl": "https://chaturbate.com",
+  "sourceUrl": "https://raw.githubusercontent.com/bagelskat/cb2gj/main/ChaturbateConfig.json",
+  "scriptUrl": "./ChaturbateScript.js",
+  "repositoryUrl": "https://github.com/bagelskat/cb2gj",
+  "version": 1,
+  "iconUrl": "https://chaturbate.com/favicon.ico",
+  "id": "b90ca6c2-d834-4e98-b975-2ae51d1c75ee",
+  "scriptSignature": "",
+  "scriptPublicKey": "",
+  "packages": ["Http"],
+  "allowEval": false,
+  "allowUrls": [
+    "chaturbate.com",
+    ".chaturbate.com",
+    ".highwebmedia.com",
+    ".mmcdn.com",
+    ".live.mmcdn.com"
+  ],
+  "settings": [
+    {
+      "variable": "gender",
+      "name": "Home feed category",
+      "description": "Which rooms to show on the home feed and in search results",
+      "type": "Dropdown",
+      "default": "0",
+      "options": ["All", "Female", "Male", "Couples", "Trans"]
+    },
+    {
+      "variable": "pageSize",
+      "name": "Rooms per page",
+      "description": "How many rooms to load at a time",
+      "type": "Dropdown",
+      "default": "1",
+      "options": ["30", "60", "90"]
+    }
+  ]
+}
